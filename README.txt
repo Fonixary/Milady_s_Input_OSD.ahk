@@ -37,6 +37,10 @@ Version differences:
 		= AutoHotkey64 - interval self-reset.ahk -> shut off when input interval is simply narrower than the defined interval;
 		= AutoHotkey64 - time window self-reset.ahk -> to block the programmable keyboard's macro burst input;
 
+Alignment difference: 
+	- Left to Right -> the GUI blocks growing from the left edge to the right;
+	- Right to Left -> the GUI blocks growing from the right edge to the left, instead of extending the head block;
+
 >> 	Use the "A_MaxHotkeysPerInterval" only to prevent a Hard Break (pop-up prompt window of the AHK itself).
 >> 	If you don't need the blocking (like me), just use the base version for the best performance. (Despite the computer doesn't care.)
 
